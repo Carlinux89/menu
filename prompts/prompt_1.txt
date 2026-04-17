@@ -1,0 +1,16 @@
+//prompt1
+quiero una interfaz visual, intuitiva y profesional, es aceptable agregar estilos bootstrap, este menu debe desplegarse y mostar en iconos los links para acceder al proyecto vercel.
+
+//prompt2
+genera un estilo css para la imagen, el tipo de letra y un fondo de pantalla, usa dos colores para una mejor experiencia para el usuario.
+El nombre del autor debe ir debajo de la imagen.
+debe ser reponsive, modifica el HTML si es necesario para esta tarea.
+
+//prompt3
+quiero los iconos de los links de la siguiente manera:
+juego limon un limon
+juego cazando un gato
+simulador credito un icono de referente a dinero y una animacion al momento de elejir, revisa el HTML y dame los cambio de acuedo a los nombres de clases
+
+//prompt4
+con estos cambios realizados ahora dame el tipo de commit a aplicar 
